@@ -84,13 +84,13 @@
     },
     {
       "id": "legacy-2",
-      "title": "Project 448, RC Structural Analysis",
+      "title": "Reinforced-Concrete Building, Structural Analysis",
       "cat": "structural",
       "status": "Selected earlier work",
-      "meta": "2025 · Structural Design · Alliance Textile Mills Inc.",
-      "summary": "ETABS modeling and AutoCAD documentation for a reinforced-concrete building.",
+      "meta": "2025 · Structural Design · Contract Project",
+      "summary": "Structural modeling, analysis and AutoCAD documentation for a four-storey reinforced-concrete building.",
       "short": "RC structural analysis",
-      "body": "I delivered the full structural analysis and documentation for a 4-story, 448 sqm mixed-use RC building. Completed during my contractual engagement at Alliance Textile Mills Inc., one of three structural projects I handled during that tenure. I modeled the full RC frame in ETABS per NSCP 2015 and ACI 318-14, with a complete AutoCAD drawing set, BOQ, and project schedule. My engagement concluded due to conflicting project direction. The building is now constructed.",
+      "body": "I was the sole engineer assigned to this contract project work. I completed the structural model and analysis, AutoCAD drawings, quantity takeoffs and schedule package for a four-storey, 448 sqm mixed-use reinforced-concrete building. Employer and project identifiers are omitted.",
       "contributions": [
         "AutoCAD plans and sections for structural layouts and reinforcement",
         "RC frame in ETABS: beams, columns, slabs, seismic and gravity loads",
@@ -109,11 +109,11 @@
       ],
       "featured": false,
       "recruitment": {
-        "objective": "Model the structural response of a reinforced-concrete building.",
-        "role": "Structural modeling, analysis and documentation.",
-        "tools": "ETABS, AutoCAD, RC frame modeling and load cases.",
-        "deliverables": "ETABS structural model and engineering documentation.",
-        "verification": "Earlier project; independent calculation validation is not established by this portfolio."
+        "objective": "Complete structural modeling, analysis and project documentation for a reinforced-concrete building.",
+        "role": "Sole engineer assigned to the project work; handled modeling, analysis, drafting, takeoffs and schedule documents.",
+        "tools": "Engineering software and source files are not shown in this portfolio.",
+        "deliverables": "Structural model, drawing set, takeoffs and schedule package.",
+        "verification": "Project work is described without claiming independent approval or sign-off."
       },
       "categories": [
         "structural"
@@ -121,13 +121,13 @@
     },
     {
       "id": "legacy-3",
-      "title": "Project Steel, Industrial Warehouse Structure",
+      "title": "Industrial Steel Warehouse, Structural Analysis",
       "cat": "structural",
       "status": "Selected earlier work",
-      "meta": "2025 · Structural Design · Alliance Textile Mills Inc.",
-      "summary": "Structural modeling and analysis of an industrial steel warehouse with gravity and lateral load cases.",
+      "meta": "2025 · Structural Design · Contract Project",
+      "summary": "Structural modeling and analysis for a single-storey industrial steel warehouse.",
       "short": "Industrial warehouse analysis",
-      "body": "I delivered the full structural design for a 2,000 sqm single-story industrial steel warehouse, completed during the same Alliance Textile Mills engagement as Project 448. My scope covered framing, roof trusses, lateral bracing, foundations, and full compliance documentation per NSCP 2015 and AISC. Wind load analysis was the defining challenge, lateral pressures on the large open-plan structure required iterative bracing adjustments to satisfy drift limits. I delivered the full structural package with wind and seismic compliance verified.",
+      "body": "I handled the structural modeling and analysis for a 2,000 sqm single-storey steel warehouse, including framing, roof trusses, bracing and foundations, with related drawings and quantity and schedule information. Wind loading was a key analysis task. Employer and project identifiers are omitted.",
       "contributions": [
         "AutoCAD plans with steel frame layouts, member sizes, connections, roof bracing",
         "Quantity take-offs and construction schedule in Excel and PlanSwift"
@@ -148,11 +148,11 @@
       ],
       "featured": false,
       "recruitment": {
-        "objective": "Develop a steel warehouse model for gravity and lateral loading.",
-        "role": "Structural modeling and analysis.",
-        "tools": "ETABS, steel framing, roof trusses, wind and seismic load cases.",
-        "deliverables": "Warehouse structural model and design documentation.",
-        "verification": "Earlier project; source scope is described without a new certification claim."
+        "objective": "Model and analyze an industrial steel warehouse for gravity and lateral loading.",
+        "role": "Sole engineer assigned to the project work; handled structural modeling, analysis and documentation.",
+        "tools": "Engineering software and source files are not shown in this portfolio.",
+        "deliverables": "Structural model, drawings, takeoffs and schedule information.",
+        "verification": "Project work is described without claiming independent approval or sign-off."
       },
       "categories": [
         "structural"
@@ -160,13 +160,13 @@
     },
     {
       "id": "legacy-4",
-      "title": "Project RLS, Multi-Story Residential Building",
+      "title": "Multi-Storey Residential Building, Structural Modeling",
       "cat": "structural",
       "status": "Selected earlier work",
-      "meta": "2025 · Structural Design · Alliance Textile Mills Inc.",
-      "summary": "ETABS modeling and structural drawing development for a multi-story residential building.",
+      "meta": "2025 · Structural Design · Contract Project",
+      "summary": "Structural modeling and drawing development for a multi-storey residential building.",
       "short": "Residential structural modeling",
-      "body": "I delivered the full structural design for RLS, a multi-story residential building, completed during the same Alliance Textile Mills engagement as Project 448 and the steel warehouse. I modeled the complete RC frame in ETABS per NSCP 2015 and ACI 318-14, and produced the full AutoCAD structural drawing set covering framing, columns, and unit layouts across all floors.",
+      "body": "I handled the reinforced-concrete structural model, analysis and drawing development for a multi-storey residential building, including coordination of structural framing with architectural layouts. Employer and project identifiers are omitted.",
       "contributions": [
         "RC frame in ETABS across all floors, gravity and lateral loads",
         "AutoCAD structural drawing set coordinated against architectural unit layouts"
@@ -188,11 +188,11 @@
       ],
       "featured": false,
       "recruitment": {
-        "objective": "Coordinate structural modeling with multi-story residential documentation.",
-        "role": "Structural modeling and drawing development.",
-        "tools": "ETABS, AutoCAD and reinforced-concrete framing.",
-        "deliverables": "Structural model and coordinated drawing deliverables.",
-        "verification": "Earlier project; outputs are shown within the documented scope."
+        "objective": "Coordinate structural modeling and drawings for a multi-storey residential building.",
+        "role": "Sole engineer assigned to the project work; handled modeling, analysis and drawing development.",
+        "tools": "Engineering software and source files are not shown in this portfolio.",
+        "deliverables": "Structural model and drawing set.",
+        "verification": "Project work is described without claiming independent approval or sign-off."
       },
       "categories": [
         "structural"
@@ -200,16 +200,17 @@
     },
     {
       "id": "legacy-5",
-      "title": "Thesis, Nonlinear Seismic Analysis: Three Resilience Techniques",
+      "title": "Thesis: Seismic-Resilient Design of a Five-Storey Public School",
       "cat": "structural",
       "status": "Selected earlier work",
       "meta": "2024 · Academic Research · La Union, Philippines",
-      "summary": "A five-story school study comparing seismic-response strategies through time-history analysis.",
-      "short": "Seismic performance research",
-      "body": "Context Problem: Existing 5-story public school structure in Agoo, La Union lacked adequate seismic resilience documentation for Seismic Zone IV conditions. Client/Use: Academic thesis research, Technological Institute of the Philippines. Role Responsibilities: Designed and analyzed three independent seismic resilience systems, base isolation, buckling-restrained braces (BRBs), and steel-plate shear walls, and compared their performance using nonlinear time history analysis. Tools: ETABS, SAP2000, NSCP 2015, ASCE 7. Process Modeled the existing structure and applied each retrofit system independently. Ran nonlinear time history analysis using ground motion records scaled to site hazard levels. Evaluated inter-story drift, base shear, and floor acceleration responses across all three systems. Key Challenge: Calibrating nonlinear material properties for each system, required iterative pushover runs before committing to time history analysis. Results All three systems demonstrated measurable improvement over the unretrofitted baseline. Comparative findings documented per NSCP 2015 performance objectives.",
+      "summary": "Group-led academic study comparing three seismic-resilience systems for a public school in Agoo, La Union.",
+      "short": "Five-storey school seismic resilience study",
+      "body": "I was the group leader for our thesis on seismic-resilient design of a five-storey public secondary school in Agoo, La Union. Our team compared base isolation, buckling-restrained braces and steel-plate shear walls through nonlinear time-history analysis. I contributed across the work and discussed the study with our thesis adviser. This is academic research, not a building design approval.",
       "contributions": [
-        "Time history and nonlinear pushover analyses for strength, stiffness, and resilience",
-        "Comparative evaluation of seismic techniques with design recommendations"
+        "Group leadership and coordination across thesis work",
+        "Contribution to seismic analysis and comparison of three resilience systems",
+        "Regular technical discussion with the thesis adviser"
       ],
       "images": [
         {
@@ -223,10 +224,10 @@
       ],
       "featured": false,
       "recruitment": {
-        "objective": "Compare seismic-response strategies for a five-story school.",
-        "role": "Thesis researcher and structural-analysis contributor.",
-        "tools": "ETABS, SAP2000 and nonlinear time-history comparisons.",
-        "deliverables": "Models and comparative seismic-response findings for the thesis.",
+        "objective": "Compare seismic-resilience strategies for a five-storey public school.",
+        "role": "Group leader; contributed across the thesis and coordinated with the adviser.",
+        "tools": "Academic analysis methods; detailed software screens are not displayed.",
+        "deliverables": "Thesis manuscript and comparative findings.",
         "verification": "Academic research; not a building safety certification."
       },
       "categories": [
@@ -448,32 +449,32 @@
     },
     {
       "id": "drawing",
-      "title": "Coordinated Drafting Workflow",
-      "short": "Coordinated Drawing, Estimate & Schedule Workflow",
+      "title": "Elevator Drafting and Estimation Workflow",
+      "short": "Vertical-Transport Drafting and Estimating",
       "cat": "structural",
-      "status": "Active project · review in progress",
-      "meta": "2026 · Current project",
-      "summary": "An active coordination workflow bringing drawing sets, structural models, estimates and construction schedules into one reviewable project package.",
-      "body": "The showcase describes the workflow only. Client drawings, model files, project addresses and working estimates are kept private.",
-      "problem": "Architectural, structural and services drawings must remain consistent with the model, estimate and schedule.",
-      "contribution": "Maintained architectural, structural, electrical, mechanical, plumbing, auxiliary and site-development deliverables alongside ETABS runs, an estimate workbook and PERT/CPM schedules.",
-      "scope": "Existing drawing/model baseline; review in progress. Construction approval and model acceptance are not claimed.",
+      "status": "On hold · awaiting continuation",
+      "meta": "Selected earlier work · currently paused",
+      "summary": "Drafting and estimation contributions for elevator project work. The work is on hold until it resumes.",
+      "body": "Selected earlier work involving elevator drafting and estimation. Continuation is on hold. Client files and working documents are not displayed.",
+      "problem": "Coordinate drawing, specification, estimate and schedule information for vertical-transport project work.",
+      "contribution": "Contributed drafting, estimation and related project documentation.",
+      "scope": "Earlier project work; currently on hold. No active assignment or project approval is implied.",
       "tags": [
-        "AutoCAD",
-        "ETABS",
-        "Planning"
+        "Drafting",
+        "Estimation",
+        "Coordination"
       ],
       "images": [],
       "featured": false,
       "contributions": [],
       "mediaNotice": "Confidential",
-      "mediaNote": "Project drawings are withheld; no public screenshot is available.",
+      "mediaNote": "Project files are withheld; no public screenshot is available.",
       "recruitment": {
-        "objective": "Coordinate engineering drawings and related project documentation.",
-        "role": "Drafting and coordination work; project-specific details withheld.",
-        "tools": "Confidential project methods and files are withheld.",
-        "deliverables": "Confidential deliverables; no public project drawings.",
-        "verification": "Review remains project-specific; private evidence is not published."
+        "objective": "Support elevator drafting and estimation work.",
+        "role": "Drafting, estimating and project-documentation contributions; employer details omitted.",
+        "tools": "Working tools and private files are not displayed.",
+        "deliverables": "Project-specific documents are withheld.",
+        "verification": "Work is on hold pending continuation."
       },
       "categories": [
         "structural"
@@ -649,56 +650,36 @@
     },
     {
       "id": "mec-html-suite",
-      "title": "MEC Cost Control Suite",
-      "short": "Browser-based cost control tools",
+      "title": "Cost Control Reporting Workflow",
+      "short": "Cost tracking, reconciliation and reporting",
       "cat": "costing",
-      "status": "Local HTML tool suite",
-      "meta": "2026 · HTML-based work automation",
-      "summary": "An evolving cost-control workspace bringing the latest HELIO dashboard, expense monitoring, PDF-to-Excel extraction and engineering workflow automation into one suite.",
-      "problem": "Cost-control work spans separate expense workbooks, procurement exports, payment records and recurring documents. Each needs a clear review and reporting workflow.",
-      "contribution": "Combined five focused tools in one HTML launcher: Cost Control Dashboard, Expense Monitoring Report, Procurement & Payments Dashboard, Expense Data Reconciler and Subcontract Agreement Generator.",
-      "body": "The cost dashboard loads expense workbooks and shows monthly spend, payees, categories and data checks. The expense report builder supports category assignments, error review, Excel download and print/PDF output. Procurement views combine PO, receiving and payment exports. The reconciler offers suggested categories, supplier review and reviewed-ledger export. The agreement generator turns form inputs into a document preview with print/PDF and Word-compatible .doc export.",
-      "scope": "Described from the local HTML implementation. No client data or contract text is included here. Export accuracy, workbook compatibility and agreement wording require review for each use; this portfolio does not claim production acceptance.",
+      "status": "Internal workflow · interface withheld",
+      "meta": "2026 · Cost-control workflow development",
+      "summary": "Internal workflow improvements for cost monitoring, expense review, procurement and payment reconciliation, billings, and reporting. No interface or company records are shown.",
+      "problem": "Recurring cost-control work involves information that must be organized, checked and summarized consistently.",
+      "contribution": "Developed internal reporting and reconciliation workflows to make recurring cost-control tasks easier to review.",
+      "body": "A set of internal cost-control workflow improvements covering cost monitoring, expense review, procurement and payment reconciliation, billings and reporting. Described at a high level; no internal interface, source files, project records or financial data are shown.",
+      "scope": "Text-only project summary. Internal interfaces, client records, contract text and financial data remain private.",
       "tags": [
-        "HTML / JavaScript",
-        "Excel workflows",
-        "Cost control"
+        "Cost control",
+        "Reporting",
+        "Reconciliation"
       ],
-      "images": [
-        {
-          "src": "assets/img/mec-suite-preview.png",
-          "alt": "MEC Cost Control Suite dashboard and tool navigation, with no workbook or project records loaded.",
-          "caption": "Actual MEC suite interface. No workbook or project records are loaded in this preview."
-        }
-      ],
+      "images": [],
       "featured": true,
       "contributions": [
-        "One launcher for five cost-control workflows",
-        "Workbook imports, review queues and Excel outputs",
-        "Form-driven document preview and Word-compatible export"
+        "Cost monitoring and recurring reporting workflows",
+        "Expense and payment reconciliation support",
+        "Reviewable documentation and follow-up"
       ],
       "sections": [
         {
-          "title": "Implemented workflow foundation",
-          "text": "The cost dashboard loads expense workbooks and shows monthly spend, payees, categories and data checks. The expense report builder supports category assignments, error review, Excel download and print/PDF output. Procurement views combine PO, receiving and payment exports. The reconciler offers suggested categories, supplier review and reviewed-ledger export. The agreement generator turns form inputs into a document preview with print/PDF and Word-compatible .doc export."
+          "title": "Workflow scope",
+          "text": "Internal workflow improvements support cost monitoring, expense review, procurement and payment reconciliation, billings and reporting."
         },
         {
-          "title": "Project evolution",
-          "text": "This is one evolving project. Project HELIO’s newest dashboard, Expense Monitoring Normalizer, CV/PDF-to-Excel extraction and the former Engineering Tools Suite now belong to MEC Cost Control Suite. Earlier standalone entries are retained here as development history, rather than counted as separate current projects."
-        },
-        {
-          "title": "Earlier workflow components",
-          "items": [
-            "Project HELIO, Cost Control Intelligence System: A dashboard linking budget versus actual costs, cash flow and expense monitoring.",
-            "CV Data Extractor — Borderless PDF to Excel: Python extraction of borderless voucher reports using layout positions and persistent date context.",
-            "Expense Monitoring Normalizer: Python cleanup of inconsistent Excel expense sheets into a consistent reporting structure.",
-            "Engineering Tools Suite — Desktop App: A modular Python/Tkinter desktop suite for endorsement tracking, document filing and office tasks.",
-            "PO / Voucher Ledger Reconciliation: A review-first reconciliation workflow connecting purchase orders and vouchers to a categorized expense ledger."
-          ]
-        },
-        {
-          "title": "Current media",
-          "text": "The suite interface is shown without a loaded workbook. Confidential project records and populated cost estimates remain withheld."
+          "title": "Privacy",
+          "text": "No internal interface, source files, project records or financial data are shown."
         }
       ],
       "evolution": [
@@ -713,7 +694,7 @@
           "period": "2026 · ongoing iteration"
         },
         {
-          "title": "MEC Cost Control Suite",
+          "title": "Cost Control Reporting Workflow",
           "text": "Those utilities evolved into the current browser suite, alongside dashboard, reporting and reconciliation workflows.",
           "includes": [
             "Latest HELIO dashboard",
@@ -832,25 +813,25 @@
       "date": "April 2026 – Present",
       "title": "Cost Control Engineer",
       "company": "Millennium Erectors Corporation",
-      "desc": "Budget monitoring, variance analysis, EAC forecasts and cash-flow reporting across active construction projects. Developing Excel/VBA dashboards to make reporting clearer and more repeatable."
+      "desc": "Cost monitoring and reporting across concurrent project assignments. Most assignments were underway before I joined. ACEN QN1 began around my start and is expected to finish in 2027. The work includes variance follow-up, forecasting, billings, retention and cash-flow review."
     },
     {
       "date": "May 2025 – April 2026",
       "title": "Cost Estimator",
       "company": "International Elevator & Equipment, Inc.",
-      "desc": "Estimated projects ranging from ₱5M to ₱700M. Built two internal tools for elevator proposals and multi-story costing, bringing linked specifications, pricing and reports into repeatable workflows."
+      "desc": "Reviewed drawings and specifications, prepared quantities and pricing inputs, and developed elevator and escalator proposals. Built repeatable internal proposal and multi-storey costing workflows and handled revisions and technical queries."
     },
     {
-      "date": "January – April 2025",
+      "date": "January – March 2025",
       "title": "Junior Civil Engineer",
-      "company": "Alliance Textile Mills Inc.",
-      "desc": "Assisted ETABS structural modeling, AutoCAD documentation and engineering plan review. Prepared quantity takeoffs and construction-related schedules."
+      "company": "Contract project work (employer name withheld)",
+      "desc": "Sole engineer assigned on the work. Completed structural modeling, analysis and drafting, quantity takeoffs, and schedule packages across residential, warehouse, and existing-structure projects."
     },
     {
-      "date": "2024 Q1 and Q2",
-      "title": "Engineering Intern",
-      "company": "On-site Construction Experience",
-      "desc": "Gained practical site experience in construction sequencing, coordination and constructability, informing later modeling and design work."
+      "date": "January – April 2024",
+      "title": "Construction Engineering Intern",
+      "company": "Commission on Audit – Sandiganbayan",
+      "desc": "Prepared formwork-related drafting, supported construction schedule preparation, and worked with site coordination and construction documentation."
     }
   ],
   "education": [
@@ -863,16 +844,6 @@
       "title": "Senior High School, STEM Track",
       "school": "University of Makati",
       "date": "2018 – 2020"
-    },
-    {
-      "title": "CS50x: Introduction to Computer Science",
-      "school": "Harvard University · via edX · Self-paced",
-      "date": "2025 – Present"
-    },
-    {
-      "title": "Backend Development with Python",
-      "school": "Boot.dev · Self-paced",
-      "date": "2025 – Present"
     },
     {
       "title": "PlanSwift Digital Quantity Take-offs",
@@ -905,9 +876,14 @@
       "date": "ABET-Accredited Program"
     },
     {
-      "title": "COSH (Construction Occupational Safety and Health)",
-      "school": "Currently undergoing training",
-      "date": "Work in progress"
+      "title": "Performance-Based Design for Beginners: Basic Concepts and Applications",
+      "school": "EIT webinar · Certificate of attendance",
+      "date": "June 26, 2025"
+    },
+    {
+      "title": "Foundation Design Made Easy: Simplified Workflows using the New STAAD Foundation Advanced 2026",
+      "school": "Xstructures Engineering Consultants · webinar completion · 1 CEU",
+      "date": "August 4–5, 2026"
     }
   ],
   "revision": "8.0",
