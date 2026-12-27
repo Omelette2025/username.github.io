@@ -1,0 +1,31 @@
+:root {
+  --bg: #f6f3eb;
+  --surface: #fffdf8;
+  --surface2: #ecefe7;
+  --text: #18211a;
+  --muted: #596159;
+  --accent: #45634e;
+  --border: #d8ddd3;
+  --button-text: #fffdf8;
+  --hero-accent: #45634e;
+}
+
+/* Keep the panda and bamboo identity while quieting the recruiter path. */
+.profile-rail { background: #fffdf8; }
+.rail-brand, .rail-nav a, .section-heading h2, .project-info h3 { letter-spacing: -.02em; }
+.visit-counter, .view-controls, .rail-bottom { display: none !important; }
+.rail-nav a[href="#supporting"], .rail-nav a[href="#workflow"] { display: none; }
+.hero { background: #f6f3eb; }
+.hero h1 { max-width: 10.5ch; font-size: clamp(2.8rem, 6vw, 5.6rem); line-height: .98; }
+.hero h1 span { color: #45634e; }
+.hero-copy { max-width: 58ch; }
+.section { padding-block: clamp(3.2rem, 7vw, 6.5rem); }
+.resume-panel, .project-card, .featured-card { border-radius: 14px; box-shadow: 0 8px 25px rgb(24 33 26 / 5%); }
+.project-card:hover, .featured-card:hover { transform: translateY(-2px); }
+.tags span { border-radius: 999px; }
+.mobile-dock { background: #fffdf8; }
+@media (max-width: 760px) {
+  .hero h1 { max-width: 12ch; font-size: clamp(2.5rem, 12vw, 4rem); }
+  .section { padding-block: 3.25rem; }
+}
+
